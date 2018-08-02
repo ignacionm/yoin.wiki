@@ -46,11 +46,9 @@ Select MySQL Driver
 
 Complete form with your MySQL Server user pass
 
-Finally use the next JDBC URL `jdbc:mysql://localhost:3306/yoindb?zeroDateTimeBehavior=convertToNull`
-
+Use the next JDBC URL `jdbc:mysql://localhost:3306/yoindb?zeroDateTimeBehavior=convertToNull`
 
 <a href="https://gyazo.com/6a90baeee390cb75ef58225b16b17c0e"><img src="https://i.gyazo.com/6a90baeee390cb75ef58225b16b17c0e.png" alt="Image from Gyazo" width="633"/></a>
-
 
 Press finish and you can watch the conection like this
 
