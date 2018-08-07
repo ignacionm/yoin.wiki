@@ -13,7 +13,7 @@ A computer with:
 # Create Data Base 
 Open MySQL Workbench
 
-``CREATE SCHEMA `yoin` ;``
+``CREATE SCHEMA `yoindb` ;``
 
 Create User table
 
